@@ -1,0 +1,29 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Масив" Height="350" Width="500">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBlock Text="Введіть n:" VerticalAlignment="Center" Margin="0,0,10,0"/>
+            <TextBox x:Name="get_n" Width="100" Margin="0,0,10,0"/>
+            <Button Content="Обчислити" Click="Button_Click"/>
+        </StackPanel>
+
+        <TextBlock Text="Оригінальний масив:" Grid.Row="1"/>
+        <TextBox x:Name="text1" Grid.Row="1" Margin="150,0,0,0" Width="300" IsReadOnly="True"/>
+
+        <TextBlock Text="Добуток індексів:" Grid.Row="2"/>
+        <TextBox x:Name="text2" Grid.Row="2" Margin="150,0,0,0" Width="300" IsReadOnly="True"/>
+
+        <TextBlock Text="Відсортований фрагмент:" Grid.Row="3"/>
+        <TextBox x:Name="text3" Grid.Row="3" Margin="150,0,0,0" Width="300" IsReadOnly="True"/>
+    </Grid>
+</Window>
