@@ -24,10 +24,8 @@ namespace WpfApp1
                     mas[i] = Math.Round(rand, 2);
                 }
 
-                // 1. Оригінальний масив
                 text1.Text = string.Join(", ", mas);
 
-                // 2. Знаходження мін і макс
                 int minIndex = 0;
                 int maxIndex = 0;
 
@@ -54,7 +52,6 @@ namespace WpfApp1
                     ? $"Між [{minIndex}] і [{maxIndex}] → {product}"
                     : "Немає елементів між мінімумом і максимумом";
 
-                // 3. Сортування між min і max
                 if (end - start > 1)
                 {
                     double[] middle = new double[end - start - 1];
